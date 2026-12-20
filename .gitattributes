@@ -1,0 +1,2 @@
+# 证书生成器按 UTF-8 和 LF 逐字节复查 Lean 源码。
+*.lean text eol=lf

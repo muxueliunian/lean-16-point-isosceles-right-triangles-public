@@ -1,0 +1,19 @@
+# Lean / Lake
+.lake/
+*.olean
+*.ilean
+*.trace
+
+# 本地实验
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+*.obj
+*.o
+*.exe
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

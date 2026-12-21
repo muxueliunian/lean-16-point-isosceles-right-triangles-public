@@ -9,3 +9,9 @@ rev = "v4.33.1"
 
 [[lean_lib]]
 name = "Triangles16"
+
+[[lean_lib]]
+name = "Hand16"
+
+[[lean_lib]]
+name = "Parity16"

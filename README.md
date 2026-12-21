@@ -45,3 +45,7 @@ The plan checks the import graph only. The second command compiles from source i
 The [198-module cloud report](docs/CLOUD.md), `check.ps1` and the [original documentation](CATALOGUE.md) belong to the earlier proof. Both routes prove the same mathematical result. The statement audit for R2 reformulates the result and uses the parity proof.
 
 **中文导读**　十二页 R2 论文对应 [Parity16 主定理](Parity16.lean#L35)和[题意核对](src/VerifyParity16.lean#L63)，共 68 个模块。请按上面的命令核验。旧版 198 模块的云端记录只覆盖[早期枚举证明](CATALOGUE.md)。
+
+## License
+
+[MIT License](LICENSE)
